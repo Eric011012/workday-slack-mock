@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "module": "nodenext",
+    "target": "esnext",
+    "rootDir": "./src",        // 开启这个
+    "outDir": "./dist",       // 开启这个
+    "strict": true,
+    "skipLibCheck": true,
+    "verbatimModuleSyntax": false, // 面试练习建议先关掉，否则每个 import 都要写得很死板
+    "moduleResolution": "nodenext",
+    "esModuleInterop": true
+  },
+  "include": ["src/**/*"]
+}
